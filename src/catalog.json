@@ -1,0 +1,362 @@
+{
+  "definitions": {
+    "patients": {
+      "prefix": "PT",
+      "fields": [
+        "name",
+        "phone",
+        "dob",
+        "gender",
+        "address",
+        "blood"
+      ],
+      "required": [
+        "name",
+        "phone",
+        "dob",
+        "gender"
+      ],
+      "choices": {
+        "gender": [
+          "Female",
+          "Male",
+          "Other"
+        ],
+        "blood": [
+          "A+",
+          "A-",
+          "B+",
+          "B-",
+          "AB+",
+          "AB-",
+          "O+",
+          "O-",
+          "Unknown"
+        ]
+      }
+    },
+    "doctors": {
+      "prefix": "DR",
+      "fields": [
+        "name",
+        "department",
+        "phone"
+      ],
+      "required": [
+        "name",
+        "department",
+        "phone"
+      ],
+      "choices": {
+        "department": [
+          "General Medicine",
+          "Cardiology",
+          "Orthopedics",
+          "Pediatrics",
+          "Dermatology",
+          "Neurology"
+        ]
+      }
+    },
+    "appointments": {
+      "prefix": "AP",
+      "fields": [
+        "patient",
+        "doctor",
+        "date",
+        "time",
+        "type",
+        "status",
+        "notes"
+      ],
+      "required": [
+        "patient",
+        "doctor",
+        "date",
+        "time",
+        "type",
+        "status"
+      ],
+      "choices": {
+        "type": [
+          "Consultation",
+          "Follow-up",
+          "Check-up"
+        ],
+        "status": [
+          "Scheduled",
+          "Checked in",
+          "In progress",
+          "Completed",
+          "Cancelled"
+        ]
+      }
+    },
+    "admissions": {
+      "prefix": "AD",
+      "fields": [
+        "patient",
+        "doctor",
+        "date",
+        "bed",
+        "status",
+        "notes"
+      ],
+      "required": [
+        "patient",
+        "doctor",
+        "date",
+        "bed",
+        "status"
+      ],
+      "choices": {
+        "bed": [
+          "Bed 01",
+          "Bed 02",
+          "Bed 03",
+          "Bed 04",
+          "Bed 05",
+          "Bed 06",
+          "Bed 07",
+          "Bed 08",
+          "Bed 09",
+          "Bed 10",
+          "Bed 11",
+          "Bed 12",
+          "Bed 13",
+          "Bed 14",
+          "Bed 15",
+          "Bed 16",
+          "Bed 17",
+          "Bed 18",
+          "Bed 19",
+          "Bed 20",
+          "Bed 21",
+          "Bed 22",
+          "Bed 23",
+          "Bed 24"
+        ],
+        "status": [
+          "Admitted",
+          "Discharged"
+        ]
+      }
+    },
+    "billing": {
+      "prefix": "INV",
+      "fields": [
+        "patient",
+        "date",
+        "description",
+        "amount",
+        "status"
+      ],
+      "required": [
+        "patient",
+        "date",
+        "description",
+        "amount",
+        "status"
+      ],
+      "choices": {
+        "status": [
+          "Unpaid",
+          "Paid"
+        ]
+      }
+    },
+    "laboratory": {
+      "prefix": "LAB",
+      "fields": [
+        "patient",
+        "doctor",
+        "date",
+        "test",
+        "status",
+        "result"
+      ],
+      "required": [
+        "patient",
+        "doctor",
+        "date",
+        "test",
+        "status"
+      ],
+      "choices": {
+        "status": [
+          "Requested",
+          "Processing",
+          "Completed"
+        ]
+      }
+    },
+    "pharmacy": {
+      "prefix": "MED",
+      "fields": [
+        "name",
+        "unit",
+        "quantity",
+        "reorder",
+        "price"
+      ],
+      "required": [
+        "name",
+        "unit",
+        "quantity",
+        "reorder",
+        "price"
+      ],
+      "choices": {
+        "unit": [
+          "Tablets",
+          "Capsules",
+          "Bottles",
+          "Vials",
+          "Boxes"
+        ]
+      }
+    },
+    "encounters": {
+      "prefix": "VIS",
+      "fields": [
+        "patient",
+        "doctor",
+        "date",
+        "reason",
+        "findings",
+        "plan",
+        "follow_up"
+      ],
+      "required": [
+        "patient",
+        "doctor",
+        "date",
+        "reason",
+        "findings",
+        "plan"
+      ]
+    },
+    "prescriptions": {
+      "prefix": "RX",
+      "fields": [
+        "patient",
+        "doctor",
+        "date",
+        "item",
+        "quantity",
+        "instructions"
+      ],
+      "required": [
+        "patient",
+        "doctor",
+        "date",
+        "item",
+        "quantity",
+        "instructions"
+      ]
+    }
+  },
+  "roles": {
+    "Administrator": [
+      "patients",
+      "doctors",
+      "appointments",
+      "admissions",
+      "billing",
+      "laboratory",
+      "pharmacy",
+      "encounters"
+    ],
+    "Reception": [
+      "patients",
+      "appointments",
+      "admissions",
+      "billing"
+    ],
+    "Clinician": [
+      "patients",
+      "appointments",
+      "admissions",
+      "laboratory",
+      "encounters"
+    ],
+    "Pharmacist": [
+      "pharmacy"
+    ],
+    "Super Admin": [
+      "patients",
+      "doctors",
+      "appointments",
+      "admissions",
+      "billing",
+      "laboratory",
+      "pharmacy",
+      "encounters"
+    ],
+    "Patient": [],
+    "Doctor": [
+      "encounters",
+      "laboratory",
+      "prescriptions"
+    ]
+  },
+  "access": {
+    "Administrator": [
+      "patients",
+      "doctors",
+      "appointments",
+      "admissions",
+      "billing",
+      "laboratory",
+      "pharmacy",
+      "encounters",
+      "prescriptions"
+    ],
+    "Reception": [
+      "patients",
+      "doctors",
+      "appointments",
+      "admissions",
+      "billing"
+    ],
+    "Clinician": [
+      "patients",
+      "doctors",
+      "appointments",
+      "admissions",
+      "laboratory",
+      "encounters"
+    ],
+    "Pharmacist": [
+      "pharmacy",
+      "prescriptions"
+    ],
+    "Super Admin": [
+      "patients",
+      "doctors",
+      "appointments",
+      "admissions",
+      "billing",
+      "laboratory",
+      "pharmacy",
+      "encounters",
+      "prescriptions"
+    ],
+    "Patient": [
+      "patients",
+      "doctors",
+      "appointments",
+      "laboratory",
+      "billing",
+      "prescriptions"
+    ],
+    "Doctor": [
+      "patients",
+      "doctors",
+      "appointments",
+      "laboratory",
+      "encounters",
+      "prescriptions"
+    ]
+  }
+}
