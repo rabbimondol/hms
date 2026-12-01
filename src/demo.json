@@ -1,0 +1,327 @@
+{
+  "patients": [
+    {
+      "name": "Olivia Bennett",
+      "phone": "01700001000",
+      "dob": "1980-06-15",
+      "gender": "Female",
+      "blood": "O+"
+    },
+    {
+      "name": "James Wilson",
+      "phone": "01700001001",
+      "dob": "1981-06-15",
+      "gender": "Male",
+      "blood": "A+"
+    },
+    {
+      "name": "Sophia Martinez",
+      "phone": "01700001002",
+      "dob": "1982-06-15",
+      "gender": "Female",
+      "blood": "B+"
+    },
+    {
+      "name": "Liam Anderson",
+      "phone": "01700001003",
+      "dob": "1983-06-15",
+      "gender": "Male",
+      "blood": "O+"
+    },
+    {
+      "name": "Emma Thompson",
+      "phone": "01700001004",
+      "dob": "1984-06-15",
+      "gender": "Female",
+      "blood": "A+"
+    },
+    {
+      "name": "Noah Davis",
+      "phone": "01700001005",
+      "dob": "1985-06-15",
+      "gender": "Male",
+      "blood": "B+"
+    },
+    {
+      "name": "Amelia Clarke",
+      "phone": "01700001006",
+      "dob": "1986-06-15",
+      "gender": "Female",
+      "blood": "O+"
+    },
+    {
+      "name": "Ethan Parker",
+      "phone": "01700001007",
+      "dob": "1987-06-15",
+      "gender": "Male",
+      "blood": "A+"
+    },
+    {
+      "name": "Isabella Lewis",
+      "phone": "01700001008",
+      "dob": "1988-06-15",
+      "gender": "Female",
+      "blood": "B+"
+    },
+    {
+      "name": "Mason Taylor",
+      "phone": "01700001009",
+      "dob": "1989-06-15",
+      "gender": "Male",
+      "blood": "O+"
+    },
+    {
+      "name": "Charlotte Reed",
+      "phone": "01700001010",
+      "dob": "1990-06-15",
+      "gender": "Female",
+      "blood": "A+"
+    },
+    {
+      "name": "Henry Brooks",
+      "phone": "01700001011",
+      "dob": "1991-06-15",
+      "gender": "Male",
+      "blood": "B+"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Sarah Mitchell",
+      "department": "General Medicine",
+      "phone": "01800002000"
+    },
+    {
+      "name": "Dr. Daniel Kim",
+      "department": "Cardiology",
+      "phone": "01800002001"
+    },
+    {
+      "name": "Dr. Priya Sharma",
+      "department": "Orthopedics",
+      "phone": "01800002002"
+    },
+    {
+      "name": "Dr. Michael Chen",
+      "department": "Pediatrics",
+      "phone": "01800002003"
+    },
+    {
+      "name": "Dr. Emily Carter",
+      "department": "Dermatology",
+      "phone": "01800002004"
+    },
+    {
+      "name": "Dr. David Patel",
+      "department": "Neurology",
+      "phone": "01800002005"
+    }
+  ],
+  "appointments": [
+    {
+      "patient": 1,
+      "doctor": 1,
+      "date": "2026-11-29",
+      "time": "09:00",
+      "type": "Consultation",
+      "status": "Checked in"
+    },
+    {
+      "patient": 2,
+      "doctor": 2,
+      "date": "2026-11-29",
+      "time": "09:30",
+      "type": "Follow-up",
+      "status": "In progress"
+    },
+    {
+      "patient": 3,
+      "doctor": 3,
+      "date": "2026-11-29",
+      "time": "10:00",
+      "type": "Check-up",
+      "status": "Scheduled"
+    },
+    {
+      "patient": 4,
+      "doctor": 4,
+      "date": "2026-11-29",
+      "time": "10:30",
+      "type": "Consultation",
+      "status": "Completed"
+    },
+    {
+      "patient": 5,
+      "doctor": 5,
+      "date": "2026-11-29",
+      "time": "11:00",
+      "type": "Follow-up",
+      "status": "Scheduled"
+    },
+    {
+      "patient": 6,
+      "doctor": 6,
+      "date": "2026-11-29",
+      "time": "11:30",
+      "type": "Check-up",
+      "status": "Scheduled"
+    },
+    {
+      "patient": 7,
+      "doctor": 1,
+      "date": "2026-11-29",
+      "time": "12:00",
+      "type": "Consultation",
+      "status": "Scheduled"
+    },
+    {
+      "patient": 8,
+      "doctor": 2,
+      "date": "2026-11-29",
+      "time": "14:00",
+      "type": "Follow-up",
+      "status": "Scheduled"
+    }
+  ],
+  "admissions": [
+    {
+      "patient": 7,
+      "doctor": 1,
+      "date": "2026-11-29",
+      "bed": "Bed 01",
+      "status": "Admitted"
+    },
+    {
+      "patient": 8,
+      "doctor": 2,
+      "date": "2026-11-29",
+      "bed": "Bed 02",
+      "status": "Admitted"
+    },
+    {
+      "patient": 9,
+      "doctor": 3,
+      "date": "2026-11-29",
+      "bed": "Bed 03",
+      "status": "Admitted"
+    },
+    {
+      "patient": 10,
+      "doctor": 4,
+      "date": "2026-11-29",
+      "bed": "Bed 04",
+      "status": "Admitted"
+    },
+    {
+      "patient": 11,
+      "doctor": 5,
+      "date": "2026-11-29",
+      "bed": "Bed 05",
+      "status": "Admitted"
+    }
+  ],
+  "billing": [
+    {
+      "patient": 1,
+      "date": "2026-11-29",
+      "description": "Outpatient consultation",
+      "amount": 1000,
+      "status": "Paid"
+    },
+    {
+      "patient": 2,
+      "date": "2026-11-29",
+      "description": "Outpatient consultation",
+      "amount": 1250,
+      "status": "Paid"
+    },
+    {
+      "patient": 3,
+      "date": "2026-11-29",
+      "description": "Outpatient consultation",
+      "amount": 1500,
+      "status": "Paid"
+    },
+    {
+      "patient": 4,
+      "date": "2026-11-29",
+      "description": "Outpatient consultation",
+      "amount": 1750,
+      "status": "Paid"
+    },
+    {
+      "patient": 5,
+      "date": "2026-11-29",
+      "description": "Outpatient consultation",
+      "amount": 2000,
+      "status": "Paid"
+    },
+    {
+      "patient": 6,
+      "date": "2026-11-29",
+      "description": "Outpatient consultation",
+      "amount": 2250,
+      "status": "Unpaid"
+    },
+    {
+      "patient": 7,
+      "date": "2026-11-29",
+      "description": "Outpatient consultation",
+      "amount": 2500,
+      "status": "Unpaid"
+    },
+    {
+      "patient": 8,
+      "date": "2026-11-29",
+      "description": "Outpatient consultation",
+      "amount": 2750,
+      "status": "Unpaid"
+    }
+  ],
+  "laboratory": [
+    {
+      "patient": 1,
+      "doctor": 1,
+      "date": "2026-11-29",
+      "test": "Complete blood count",
+      "status": "Processing"
+    },
+    {
+      "patient": 2,
+      "doctor": 2,
+      "date": "2026-11-29",
+      "test": "Lipid profile",
+      "status": "Requested"
+    },
+    {
+      "patient": 3,
+      "doctor": 3,
+      "date": "2026-11-29",
+      "test": "Blood glucose",
+      "status": "Requested"
+    }
+  ],
+  "pharmacy": [
+    {
+      "name": "Paracetamol",
+      "unit": "Tablets",
+      "quantity": 180,
+      "reorder": 20,
+      "price": 10
+    },
+    {
+      "name": "Saline",
+      "unit": "Bottles",
+      "quantity": 12,
+      "reorder": 20,
+      "price": 10
+    },
+    {
+      "name": "Vitamin C",
+      "unit": "Tablets",
+      "quantity": 75,
+      "reorder": 20,
+      "price": 10
+    }
+  ]
+}
